@@ -1,3 +1,5 @@
+> **⚠ Unsupported — migrate to c2pool.** This Python implementation is no longer maintained. All updates and security fixes for Bitcoin Cash pool nodes are published only in [c2pool](https://github.com/frstrtr/c2pool) (`c2pool-bch`, [latest release](https://github.com/frstrtr/c2pool/releases/latest)). Only c2pool is updated. See [#1](https://github.com/frstrtr/p2poolBCH/issues/1).
+
 **Ubuntu 24.04 automated installer (recommended)**
 
 For Ubuntu 24.04 systems, we provide an interactive installer script that sets up PyPy2, builds a
